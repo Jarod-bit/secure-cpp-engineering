@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files"><UniqueIdentifier>{AFDD455C-BB44-4627-BF50-0A12AC0C0472}</UniqueIdentifier></Filter>
+    <Filter Include="Header Files"><UniqueIdentifier>{57D231C8-0F28-42E0-BAAB-682BDAF8EE41}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup><ClCompile Include="NumericOverflows.cpp"><Filter>Source Files</Filter></ClCompile></ItemGroup>
+  <ItemGroup><ClInclude Include="NumericFunctions.h"><Filter>Header Files</Filter></ClInclude></ItemGroup>
+</Project>
